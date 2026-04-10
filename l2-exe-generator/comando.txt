@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --onefile --name="l2" --noconsole --icon="resources/icons/l2.ico" --add-data="config.json;." --add-data="resources/images/spl1.png;resources/images" --add-data="resources/images/close.png;resources/images" --upx-dir="H:\BACKUP_DISCO\F\L2-EXE-SOURCE\L2EXE_py\upx" main.py
